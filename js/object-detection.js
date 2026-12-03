@@ -24,7 +24,7 @@ const LABELS_ID = [
     "mouse", "remote", "keyboard", "ponsel", "microwave",
     "oven", "pemanggang roti", "wastafel", "kulkas", "buku",
     "jam", "vas", "gunting", "boneka beruang", "pengering rambut",
-    "sikat gigi"
+    "sikat gigi", "jam tangan"
 ];
 
 const video = document.getElementById("camera");
@@ -471,7 +471,7 @@ stopButton?.addEventListener("click", stopCameraDetection);
 document.getElementById("audioEnabled")?.addEventListener("change", (event) => {
     if (event.target.checked) {
         const suara = new SpeechSynthesisUtterance(
-            "Halo, RDZ Visualab siap membantu."
+            "Halo, OmniSense siap membantu."
         );
 
         suara.lang = "id-ID";

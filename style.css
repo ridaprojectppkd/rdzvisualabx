@@ -128,7 +128,7 @@
     justify-content:space-between;
   }
   .brand{display:flex;align-items:center;gap:10px;}
-  .brand img{height:26px;width:auto;}
+  .brand img{height:48px;width:auto;}
   .navlinks{display:flex;align-items:center;gap:34px;}
   .navlinks a{
     font-size:14px;
@@ -502,7 +502,7 @@
     flex-wrap:wrap;
     gap:16px;
   }
-  footer .brand img{height:20px;}
+  footer .brand img{height:36px;}
   footer .fine{color:var(--slate-dim);font-size:12.5px;}
 
   /* ---------- responsive ---------- */
